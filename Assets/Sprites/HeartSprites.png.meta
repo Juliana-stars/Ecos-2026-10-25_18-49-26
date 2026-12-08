@@ -1,0 +1,349 @@
+fileFormatVersion: 2
+guid: d35a949ca9baa0945aa03c78af1b5c22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7957776925797500078
+    second: HeartSprites_0
+  - first:
+      213: 7947526686906410672
+    second: HeartSprites_1
+  - first:
+      213: 5634767386973855902
+    second: HeartSprites_2
+  - first:
+      213: 2763960830391410747
+    second: HeartSprites_3
+  - first:
+      213: 150585257305004833
+    second: HeartSprites_4
+  - first:
+      213: -459151717367869025
+    second: HeartSprites_5
+  - first:
+      213: 755741853080111554
+    second: HeartSprites_6
+  - first:
+      213: -6002197826527280659
+    second: HeartSprites_7
+  - first:
+      213: -706369848240174380
+    second: HeartSprites_8
+  - first:
+      213: -6682845398136987228
+    second: HeartSprites_9
+  - first:
+      213: -8187768305274497057
+    second: HeartSprites_10
+  - first:
+      213: 6223868154086626981
+    second: HeartSprites_11
+  - first:
+      213: 4726550627916475998
+    second: HeartSprites_12
+  - first:
+      213: 4368728626351501523
+    second: HeartSprites_13
+  - first:
+      213: -5843180553973741250
+    second: HeartSprites_14
+  - first:
+      213: -5527511893323340283
+    second: HeartSprites_15
+  - first:
+      213: -8751476855402321223
+    second: HeartSprites_16
+  - first:
+      213: 1956412574345603697
+    second: HeartSprites_17
+  - first:
+      213: 1483626505737119817
+    second: HeartSprites_18
+  - first:
+      213: 8270409260652421498
+    second: HeartSprites_19
+  - first:
+      213: 3380217506015394829
+    second: HeartSprites_20
+  - first:
+      213: 3088361179845315459
+    second: HeartSprites_21
+  - first:
+      213: -1225441552363864739
+    second: HeartSprites_22
+  - first:
+      213: -3306448693327462688
+    second: HeartSprites_23
+  - first:
+      213: 6529768028940995884
+    second: HeartSprites_24
+  - first:
+      213: 7708285573459699513
+    second: HeartSprites_25
+  - first:
+      213: 7034844206328946012
+    second: HeartSprites_26
+  - first:
+      213: 3311406003994388385
+    second: HeartSprites_27
+  - first:
+      213: -3859585865593426926
+    second: HeartSprites_28
+  - first:
+      213: -4039177995289175623
+    second: HeartSprites_29
+  - first:
+      213: -2072997112326819734
+    second: HeartSprites_30
+  - first:
+      213: -8050717825579925077
+    second: HeartSprites_31
+  - first:
+      213: -8064966164677338428
+    second: HeartSprites_32
+  - first:
+      213: 764008141791152656
+    second: HeartSprites_33
+  - first:
+      213: 3512679880320053345
+    second: HeartSprites_34
+  - first:
+      213: 2875382818573931212
+    second: HeartSprites_35
+  - first:
+      213: -313417199236327869
+    second: HeartSprites_36
+  - first:
+      213: -81962740676850274
+    second: HeartSprites_37
+  - first:
+      213: 3314178903400624825
+    second: HeartSprites_38
+  - first:
+      213: -5675865399269008639
+    second: HeartSprites_39
+  - first:
+      213: -5504029181269475013
+    second: HeartSprites_40
+  - first:
+      213: -3930142729929692879
+    second: HeartSprites_41
+  - first:
+      213: 5184460970443065460
+    second: HeartSprites_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeartFull
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 0
+        width: 765
+        height: 704
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b3a005c0c409190800000000000000
+      internalID: -7957776925797500078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartEmpty
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 0
+        width: 823
+        height: 682
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0f2c50a87d0ac30800000000000000
+      internalID: 4368728626351501523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 33098772a9b4d8a44a88fe7b37401ea7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      HeartEmpty: 4368728626351501523
+      HeartFull: -7957776925797500078
+      HeartSprites_10: -8187768305274497057
+      HeartSprites_11: 6223868154086626981
+      HeartSprites_12: 4726550627916475998
+      HeartSprites_14: -5843180553973741250
+      HeartSprites_15: -5527511893323340283
+      HeartSprites_16: -8751476855402321223
+      HeartSprites_17: 1956412574345603697
+      HeartSprites_18: 1483626505737119817
+      HeartSprites_19: 8270409260652421498
+      HeartSprites_2: 5634767386973855902
+      HeartSprites_20: 3380217506015394829
+      HeartSprites_21: 3088361179845315459
+      HeartSprites_22: -1225441552363864739
+      HeartSprites_23: -3306448693327462688
+      HeartSprites_24: 6529768028940995884
+      HeartSprites_25: 7708285573459699513
+      HeartSprites_26: 7034844206328946012
+      HeartSprites_27: 3311406003994388385
+      HeartSprites_28: -3859585865593426926
+      HeartSprites_29: -4039177995289175623
+      HeartSprites_3: 2763960830391410747
+      HeartSprites_30: -2072997112326819734
+      HeartSprites_31: -8050717825579925077
+      HeartSprites_32: -8064966164677338428
+      HeartSprites_33: 764008141791152656
+      HeartSprites_34: 3512679880320053345
+      HeartSprites_35: 2875382818573931212
+      HeartSprites_36: -313417199236327869
+      HeartSprites_37: -81962740676850274
+      HeartSprites_38: 3314178903400624825
+      HeartSprites_39: -5675865399269008639
+      HeartSprites_4: 150585257305004833
+      HeartSprites_40: -5504029181269475013
+      HeartSprites_41: -3930142729929692879
+      HeartSprites_42: 5184460970443065460
+      HeartSprites_5: -459151717367869025
+      HeartSprites_6: 755741853080111554
+      HeartSprites_7: -6002197826527280659
+      HeartSprites_8: -706369848240174380
+      HeartSprites_9: -6682845398136987228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

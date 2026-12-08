@@ -1,0 +1,378 @@
+fileFormatVersion: 2
+guid: 7e5ee5408e7de8c4bbdb2324b50982eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2870048852106460376
+    second: WasteSprites_0
+  - first:
+      213: -635756508338558407
+    second: WasteSprites_1
+  - first:
+      213: 4913803655373742057
+    second: WasteSprites_2
+  - first:
+      213: -8882206862022251755
+    second: WasteSprites_3
+  - first:
+      213: -4491885376049620528
+    second: WasteSprites_4
+  - first:
+      213: 7723573897687502634
+    second: WasteSprites_5
+  - first:
+      213: 4164062447670075264
+    second: WasteSprites_6
+  - first:
+      213: -8940055570335884341
+    second: WasteSprites_7
+  - first:
+      213: -2962292572899182466
+    second: WasteSprites_8
+  - first:
+      213: 1524697391664305977
+    second: WasteSprites_9
+  - first:
+      213: -35759294430503626
+    second: WasteSprites_10
+  - first:
+      213: -1948684105128216215
+    second: WasteSprites_11
+  - first:
+      213: -1083384998792103825
+    second: WasteSprites_12
+  - first:
+      213: -34306637884683120
+    second: WasteSprites_13
+  - first:
+      213: 4003976023291270866
+    second: WasteSprites_14
+  - first:
+      213: -4893221903667200163
+    second: WasteSprites_15
+  - first:
+      213: 3798409444555693621
+    second: WasteSprites_16
+  - first:
+      213: -2372669164065013409
+    second: WasteSprites_17
+  - first:
+      213: 4268733337663684968
+    second: WasteSprites_18
+  - first:
+      213: -6926683892108759312
+    second: WasteSprites_19
+  - first:
+      213: 8739539985365548196
+    second: WasteSprites_20
+  - first:
+      213: 8605469158642263727
+    second: WasteSprites_21
+  - first:
+      213: 5833150352185578439
+    second: WasteSprites_22
+  - first:
+      213: -5887683785023322089
+    second: WasteSprites_23
+  - first:
+      213: -266836352464656612
+    second: WasteSprites_24
+  - first:
+      213: -6801461694083595587
+    second: WasteSprites_25
+  - first:
+      213: 296983816000874186
+    second: WasteSprites_26
+  - first:
+      213: -9181558467101875947
+    second: WasteSprites_27
+  - first:
+      213: 8483308421248165088
+    second: WasteSprites_28
+  - first:
+      213: -1249765440744263167
+    second: WasteSprites_29
+  - first:
+      213: 9167621487350176510
+    second: WasteSprites_30
+  - first:
+      213: 2952055228169705286
+    second: WasteSprites_31
+  - first:
+      213: -1536321642931750787
+    second: WasteSprites_32
+  - first:
+      213: 1570460638556681745
+    second: WasteSprites_33
+  - first:
+      213: 5306330484979094307
+    second: WasteSprites_34
+  - first:
+      213: -7842120665032671253
+    second: WasteSprites_35
+  - first:
+      213: 7934762128384466302
+    second: WasteSprites_36
+  - first:
+      213: -5183760567954421827
+    second: WasteSprites_37
+  - first:
+      213: -2005897122450233946
+    second: WasteSprites_38
+  - first:
+      213: -3652444217871834338
+    second: WasteSprites_39
+  - first:
+      213: 1018564301436067518
+    second: WasteSprites_40
+  - first:
+      213: 6117606337006946711
+    second: WasteSprites_41
+  - first:
+      213: -4990241276171739710
+    second: WasteSprites_42
+  - first:
+      213: -1909888807130269262
+    second: WasteSprites_43
+  - first:
+      213: 6506952184462172096
+    second: WasteSprites_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WasteBottle
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 21
+        width: 538
+        height: 683
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcb2dd893674d720800000000000000
+      internalID: 2870048852106460376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WasteCan
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 39
+        width: 514
+        height: 597
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb90e143da8ee380800000000000000
+      internalID: -8940055570335884341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WastePaper
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 0
+        width: 543
+        height: 572
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9379d141330d82510800000000000000
+      internalID: 1524697391664305977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f00fcdea7bfdf34488978cc5bf561472
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WasteBottle: 2870048852106460376
+      WasteCan: -8940055570335884341
+      WastePaper: 1524697391664305977
+      WasteSprites_1: -635756508338558407
+      WasteSprites_10: -35759294430503626
+      WasteSprites_11: -1948684105128216215
+      WasteSprites_12: -1083384998792103825
+      WasteSprites_13: -34306637884683120
+      WasteSprites_14: 4003976023291270866
+      WasteSprites_15: -4893221903667200163
+      WasteSprites_16: 3798409444555693621
+      WasteSprites_17: -2372669164065013409
+      WasteSprites_18: 4268733337663684968
+      WasteSprites_19: -6926683892108759312
+      WasteSprites_2: 4913803655373742057
+      WasteSprites_20: 8739539985365548196
+      WasteSprites_21: 8605469158642263727
+      WasteSprites_22: 5833150352185578439
+      WasteSprites_23: -5887683785023322089
+      WasteSprites_24: -266836352464656612
+      WasteSprites_25: -6801461694083595587
+      WasteSprites_26: 296983816000874186
+      WasteSprites_27: -9181558467101875947
+      WasteSprites_28: 8483308421248165088
+      WasteSprites_29: -1249765440744263167
+      WasteSprites_3: -8882206862022251755
+      WasteSprites_30: 9167621487350176510
+      WasteSprites_31: 2952055228169705286
+      WasteSprites_32: -1536321642931750787
+      WasteSprites_33: 1570460638556681745
+      WasteSprites_34: 5306330484979094307
+      WasteSprites_35: -7842120665032671253
+      WasteSprites_36: 7934762128384466302
+      WasteSprites_37: -5183760567954421827
+      WasteSprites_38: -2005897122450233946
+      WasteSprites_39: -3652444217871834338
+      WasteSprites_4: -4491885376049620528
+      WasteSprites_40: 1018564301436067518
+      WasteSprites_41: 6117606337006946711
+      WasteSprites_42: -4990241276171739710
+      WasteSprites_43: -1909888807130269262
+      WasteSprites_44: 6506952184462172096
+      WasteSprites_5: 7723573897687502634
+      WasteSprites_6: 4164062447670075264
+      WasteSprites_8: -2962292572899182466
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

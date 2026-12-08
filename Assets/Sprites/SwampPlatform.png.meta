@@ -1,0 +1,1250 @@
+fileFormatVersion: 2
+guid: e3f1e0cd06ccb8a438a29f22313b6942
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8472829441137466906
+    second: SwampPlatform_0
+  - first:
+      213: -7265237353534427480
+    second: SwampPlatform_1
+  - first:
+      213: -3627135338189646515
+    second: SwampPlatform_2
+  - first:
+      213: -3713920133013793241
+    second: SwampPlatform_3
+  - first:
+      213: 4018308886005011997
+    second: SwampPlatform_4
+  - first:
+      213: 7418658162836845613
+    second: SwampPlatform_5
+  - first:
+      213: -5543179589016870703
+    second: SwampPlatform_6
+  - first:
+      213: -8502772449183272013
+    second: SwampPlatform_7
+  - first:
+      213: 2750343827084975219
+    second: SwampPlatform_8
+  - first:
+      213: -9024477067067657732
+    second: SwampPlatform_9
+  - first:
+      213: 542391095382746974
+    second: SwampPlatform_10
+  - first:
+      213: 349662999763569564
+    second: SwampPlatform_11
+  - first:
+      213: 1692353602428452255
+    second: SwampPlatform_12
+  - first:
+      213: 5793740152175683964
+    second: SwampPlatform_13
+  - first:
+      213: -2946255595717230873
+    second: SwampPlatform_14
+  - first:
+      213: -4200955367288867779
+    second: SwampPlatform_15
+  - first:
+      213: 6589712442114573429
+    second: SwampPlatform_16
+  - first:
+      213: 6756031170024516572
+    second: SwampPlatform_17
+  - first:
+      213: 7566528342850279055
+    second: SwampPlatform_18
+  - first:
+      213: -8180821139234700358
+    second: SwampPlatform_19
+  - first:
+      213: -3252449148236673330
+    second: SwampPlatform_20
+  - first:
+      213: 5430889043908412166
+    second: SwampPlatform_21
+  - first:
+      213: -92939615944406176
+    second: SwampPlatform_22
+  - first:
+      213: 352082210660764764
+    second: SwampPlatform_23
+  - first:
+      213: 4539766206683849291
+    second: SwampPlatform_24
+  - first:
+      213: 3695198770175378403
+    second: SwampPlatform_25
+  - first:
+      213: -909280119034122833
+    second: SwampPlatform_26
+  - first:
+      213: 648545741962210571
+    second: SwampPlatform_27
+  - first:
+      213: -6214782922742061920
+    second: SwampPlatform_28
+  - first:
+      213: 2382009039924755750
+    second: SwampPlatform_29
+  - first:
+      213: -1480117822674749536
+    second: SwampPlatform_30
+  - first:
+      213: -8421684261934511932
+    second: SwampPlatform_31
+  - first:
+      213: 3184299985775434595
+    second: SwampPlatform_32
+  - first:
+      213: -3153142372996742038
+    second: SwampPlatform_33
+  - first:
+      213: 1817331160149843297
+    second: SwampPlatform_34
+  - first:
+      213: -7678952275829944735
+    second: SwampPlatform_35
+  - first:
+      213: -3624993953387762947
+    second: SwampPlatform_36
+  - first:
+      213: 1008008783162400200
+    second: SwampPlatform_37
+  - first:
+      213: 7282110454193678443
+    second: SwampPlatform_38
+  - first:
+      213: 2740794497593904950
+    second: SwampPlatform_39
+  - first:
+      213: 4374997519464355606
+    second: SwampPlatform_40
+  - first:
+      213: -6025746514746716399
+    second: SwampPlatform_41
+  - first:
+      213: 4560644393791708818
+    second: SwampPlatform_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SwampPlatform_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2157
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1a786a3867a6a80800000000000000
+      internalID: -8472829441137466906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_1
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 681
+        width: 54
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae6eadae11bc2b90800000000000000
+      internalID: -7265237353534427480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_2
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 699
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4590f690a3d9adc0800000000000000
+      internalID: -3627135338189646515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_3
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 646
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7269a83f051857cc0800000000000000
+      internalID: -3713920133013793241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_4
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 658
+        width: 61
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16df1454a6e3c730800000000000000
+      internalID: 4018308886005011997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_5
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 699
+        width: 38
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2431f91b4e54f660800000000000000
+      internalID: 7418658162836845613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_6
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 691
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d02476688ba213b0800000000000000
+      internalID: -5543179589016870703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_7
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 693
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3f370d185100a80800000000000000
+      internalID: -8502772449183272013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_8
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 681
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c9697832f2b2620800000000000000
+      internalID: 2750343827084975219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_9
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 685
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1f5c5dbed92c280800000000000000
+      internalID: -9024477067067657732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_10
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 682
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57af99d3d5f68700800000000000000
+      internalID: 542391095382746974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_11
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 682
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b410c45a04ad400800000000000000
+      internalID: 349662999763569564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_12
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 651
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9db91b82a27c7710800000000000000
+      internalID: 1692353602428452255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_13
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 659
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79695bc8ff776050800000000000000
+      internalID: 5793740152175683964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_14
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 665
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee74c7452ccc17d0800000000000000
+      internalID: -2946255595717230873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_15
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 657
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34f97fd95533b5c0800000000000000
+      internalID: -4200955367288867779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_16
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 667
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57406346d8c537b50800000000000000
+      internalID: 6589712442114573429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_17
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 637
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb27ccdd8e32cd50800000000000000
+      internalID: 6756031170024516572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_18
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 655
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86148a4075b10960800000000000000
+      internalID: 7566528342850279055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_19
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 644
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3c8e88482e77e80800000000000000
+      internalID: -8180821139234700358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_20
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 641
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecec45d5bbafcd2d0800000000000000
+      internalID: -3252449148236673330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_21
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 626
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603c8b4bfc46e5b40800000000000000
+      internalID: 5430889043908412166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_22
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 636
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b821669efc5bef0800000000000000
+      internalID: -92939615944406176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_23
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 627
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c4b2ab7e8d2e400800000000000000
+      internalID: 352082210660764764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_24
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 606
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42a6b0ff4d700f30800000000000000
+      internalID: 4539766206683849291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_25
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 546
+        width: 74
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e383c614bbf74330800000000000000
+      internalID: 3695198770175378403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_26
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 640
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad65af9c869163f0800000000000000
+      internalID: -909280119034122833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_27
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 642
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0def3a8ae8100900800000000000000
+      internalID: 648545741962210571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_28
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 631
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4abcdebd7a0c9a0800000000000000
+      internalID: -6214782922742061920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_29
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 638
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dfb74f9989e0120800000000000000
+      internalID: 2382009039924755750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_30
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 626
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a73fb9aea0957be0800000000000000
+      internalID: -1480117822674749536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_31
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 645
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c845e4a8ca202b80800000000000000
+      internalID: -8421684261934511932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_32
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 640
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b1d6647f7e03c20800000000000000
+      internalID: 3184299985775434595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_33
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 637
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a640c43c7b9cd34d0800000000000000
+      internalID: -3153142372996742038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_34
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 634
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ddaffbf05783910800000000000000
+      internalID: 1817331160149843297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_35
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 624
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e8af70791ee6590800000000000000
+      internalID: -7678952275829944735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_36
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 635
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa2267943f61bdc0800000000000000
+      internalID: -3624993953387762947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_37
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 612
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd5edac5aa2dfd00800000000000000
+      internalID: 1008008783162400200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_38
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 528
+        width: 53
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b686f5530e04f0560800000000000000
+      internalID: 7282110454193678443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_39
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 0
+        width: 66
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f0e6ff212490620800000000000000
+      internalID: 2740794497593904950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_40
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 16
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61753e0701d17bc30800000000000000
+      internalID: 4374997519464355606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_41
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 11
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f49f9787f306ca0800000000000000
+      internalID: -6025746514746716399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwampPlatform_42
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 13
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ed4dea9e9aa4f30800000000000000
+      internalID: 4560644393791708818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SwampPlatform_0: -8472829441137466906
+      SwampPlatform_1: -7265237353534427480
+      SwampPlatform_10: 542391095382746974
+      SwampPlatform_11: 349662999763569564
+      SwampPlatform_12: 1692353602428452255
+      SwampPlatform_13: 5793740152175683964
+      SwampPlatform_14: -2946255595717230873
+      SwampPlatform_15: -4200955367288867779
+      SwampPlatform_16: 6589712442114573429
+      SwampPlatform_17: 6756031170024516572
+      SwampPlatform_18: 7566528342850279055
+      SwampPlatform_19: -8180821139234700358
+      SwampPlatform_2: -3627135338189646515
+      SwampPlatform_20: -3252449148236673330
+      SwampPlatform_21: 5430889043908412166
+      SwampPlatform_22: -92939615944406176
+      SwampPlatform_23: 352082210660764764
+      SwampPlatform_24: 4539766206683849291
+      SwampPlatform_25: 3695198770175378403
+      SwampPlatform_26: -909280119034122833
+      SwampPlatform_27: 648545741962210571
+      SwampPlatform_28: -6214782922742061920
+      SwampPlatform_29: 2382009039924755750
+      SwampPlatform_3: -3713920133013793241
+      SwampPlatform_30: -1480117822674749536
+      SwampPlatform_31: -8421684261934511932
+      SwampPlatform_32: 3184299985775434595
+      SwampPlatform_33: -3153142372996742038
+      SwampPlatform_34: 1817331160149843297
+      SwampPlatform_35: -7678952275829944735
+      SwampPlatform_36: -3624993953387762947
+      SwampPlatform_37: 1008008783162400200
+      SwampPlatform_38: 7282110454193678443
+      SwampPlatform_39: 2740794497593904950
+      SwampPlatform_4: 4018308886005011997
+      SwampPlatform_40: 4374997519464355606
+      SwampPlatform_41: -6025746514746716399
+      SwampPlatform_42: 4560644393791708818
+      SwampPlatform_5: 7418658162836845613
+      SwampPlatform_6: -5543179589016870703
+      SwampPlatform_7: -8502772449183272013
+      SwampPlatform_8: 2750343827084975219
+      SwampPlatform_9: -9024477067067657732
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

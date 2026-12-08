@@ -1,0 +1,308 @@
+fileFormatVersion: 2
+guid: 2279f37f6bb0fb34b90a423b258ef6ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4585947704044460074
+    second: PortalSprites_0
+  - first:
+      213: -9056077712002838747
+    second: PortalSprites_1
+  - first:
+      213: 165622725613708027
+    second: PortalSprites_2
+  - first:
+      213: 7795242790788380438
+    second: PortalSprites_3
+  - first:
+      213: 7896872115632573329
+    second: PortalSprites_4
+  - first:
+      213: -4734844951055454568
+    second: PortalSprites_5
+  - first:
+      213: 7624785080559577716
+    second: PortalSprites_6
+  - first:
+      213: 8133451520162347811
+    second: PortalSprites_7
+  - first:
+      213: 2735229367334520791
+    second: PortalSprites_8
+  - first:
+      213: 3579423763236094945
+    second: PortalSprites_9
+  - first:
+      213: -704478210394796107
+    second: PortalSprites_10
+  - first:
+      213: 4392236719873993277
+    second: PortalSprites_11
+  - first:
+      213: -6270919125928134226
+    second: PortalSprites_12
+  - first:
+      213: -4732021855828837179
+    second: PortalSprites_13
+  - first:
+      213: 4081488123025984647
+    second: PortalSprites_14
+  - first:
+      213: -208651257625442854
+    second: PortalSprites_15
+  - first:
+      213: 1996287790078192167
+    second: PortalSprites_16
+  - first:
+      213: 2205901629182245433
+    second: PortalSprites_17
+  - first:
+      213: 5864539717955842978
+    second: PortalSprites_18
+  - first:
+      213: -7760246409912217175
+    second: PortalSprites_19
+  - first:
+      213: -3349830277288168811
+    second: PortalSprites_20
+  - first:
+      213: 3449953699822868212
+    second: PortalSprites_21
+  - first:
+      213: -4981016813823376871
+    second: PortalSprites_22
+  - first:
+      213: 6354959884966358606
+    second: PortalSprites_23
+  - first:
+      213: 2753722958681004128
+    second: PortalSprites_24
+  - first:
+      213: -578987521734403260
+    second: PortalSprites_25
+  - first:
+      213: 8127218363962963921
+    second: PortalSprites_26
+  - first:
+      213: -3387870412957118466
+    second: PortalSprites_27
+  - first:
+      213: -579059706349203382
+    second: PortalSprites_28
+  - first:
+      213: 4096144874312234225
+    second: PortalSprites_29
+  - first:
+      213: 6863306501167112134
+    second: PortalSprites_30
+  - first:
+      213: 7082237823077135430
+    second: PortalSprites_31
+  - first:
+      213: 8127404347833745929
+    second: PortalSprites_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PortalLocked
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 27
+        width: 909
+        height: 795
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d769ed4cd07b50c0800000000000000
+      internalID: -4585947704044460074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PortalUnlocked
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 17
+        width: 937
+        height: 801
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f0db55d49525280800000000000000
+      internalID: -9056077712002838747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 430b9a06035151643b0e5930924251e2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PortalLocked: -4585947704044460074
+      PortalSprites_10: -704478210394796107
+      PortalSprites_11: 4392236719873993277
+      PortalSprites_12: -6270919125928134226
+      PortalSprites_13: -4732021855828837179
+      PortalSprites_14: 4081488123025984647
+      PortalSprites_15: -208651257625442854
+      PortalSprites_16: 1996287790078192167
+      PortalSprites_17: 2205901629182245433
+      PortalSprites_18: 5864539717955842978
+      PortalSprites_19: -7760246409912217175
+      PortalSprites_2: 165622725613708027
+      PortalSprites_20: -3349830277288168811
+      PortalSprites_21: 3449953699822868212
+      PortalSprites_22: -4981016813823376871
+      PortalSprites_23: 6354959884966358606
+      PortalSprites_24: 2753722958681004128
+      PortalSprites_25: -578987521734403260
+      PortalSprites_26: 8127218363962963921
+      PortalSprites_27: -3387870412957118466
+      PortalSprites_28: -579059706349203382
+      PortalSprites_29: 4096144874312234225
+      PortalSprites_3: 7795242790788380438
+      PortalSprites_30: 6863306501167112134
+      PortalSprites_31: 7082237823077135430
+      PortalSprites_32: 8127404347833745929
+      PortalSprites_4: 7896872115632573329
+      PortalSprites_5: -4734844951055454568
+      PortalSprites_6: 7624785080559577716
+      PortalSprites_7: 8133451520162347811
+      PortalSprites_8: 2735229367334520791
+      PortalSprites_9: 3579423763236094945
+      PortalUnlocked: -9056077712002838747
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

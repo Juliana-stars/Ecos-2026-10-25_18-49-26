@@ -1,0 +1,359 @@
+fileFormatVersion: 2
+guid: 23da20aeae5c090438d23a4d25ee2f96
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5487133812919187402
+    second: ResultIcons_0
+  - first:
+      213: 4593281711744710490
+    second: ResultIcons_1
+  - first:
+      213: 8045393638601645305
+    second: ResultIcons_2
+  - first:
+      213: -5598521358153024905
+    second: ResultIcons_3
+  - first:
+      213: 1765781647759497843
+    second: ResultIcons_4
+  - first:
+      213: -2187907247539653996
+    second: ResultIcons_5
+  - first:
+      213: 1627905803038906569
+    second: ResultIcons_6
+  - first:
+      213: 2236325122163108325
+    second: ResultIcons_7
+  - first:
+      213: -2465408564003433285
+    second: ResultIcons_8
+  - first:
+      213: -2476826268512139851
+    second: ResultIcons_9
+  - first:
+      213: -3776648757683804543
+    second: ResultIcons_10
+  - first:
+      213: -5542815431092767302
+    second: ResultIcons_11
+  - first:
+      213: -2298697392403259772
+    second: ResultIcons_12
+  - first:
+      213: -887511814463412627
+    second: ResultIcons_13
+  - first:
+      213: -8215908856079015832
+    second: ResultIcons_14
+  - first:
+      213: 2134910376851221541
+    second: ResultIcons_15
+  - first:
+      213: -800106304439598498
+    second: ResultIcons_16
+  - first:
+      213: -8261297587779548654
+    second: ResultIcons_17
+  - first:
+      213: -6935357370967469710
+    second: ResultIcons_18
+  - first:
+      213: 3935439601487652429
+    second: ResultIcons_19
+  - first:
+      213: -7710133566290063259
+    second: ResultIcons_20
+  - first:
+      213: -8611014132325046625
+    second: ResultIcons_21
+  - first:
+      213: 4252766599645549957
+    second: ResultIcons_22
+  - first:
+      213: 8640025286336385593
+    second: ResultIcons_23
+  - first:
+      213: 455000974836878116
+    second: ResultIcons_24
+  - first:
+      213: -720107485682248769
+    second: ResultIcons_25
+  - first:
+      213: 5301654990894766525
+    second: ResultIcons_26
+  - first:
+      213: 5905671829025059306
+    second: ResultIcons_27
+  - first:
+      213: -9169937886732688199
+    second: ResultIcons_28
+  - first:
+      213: -4468877918529711828
+    second: ResultIcons_29
+  - first:
+      213: -8212853843118169912
+    second: ResultIcons_30
+  - first:
+      213: 5395007989691031841
+    second: ResultIcons_31
+  - first:
+      213: -1185251004754932470
+    second: ResultIcons_32
+  - first:
+      213: 3733870156340958156
+    second: ResultIcons_33
+  - first:
+      213: -5009060521336718102
+    second: ResultIcons_34
+  - first:
+      213: 3849794086663752095
+    second: ResultIcons_35
+  - first:
+      213: 216663308439389606
+    second: ResultIcons_36
+  - first:
+      213: -2412182075148300636
+    second: ResultIcons_37
+  - first:
+      213: 1664557074365114094
+    second: ResultIcons_38
+  - first:
+      213: -4646742510615539899
+    second: ResultIcons_39
+  - first:
+      213: -7451075160904666060
+    second: ResultIcons_40
+  - first:
+      213: 2393306394613741311
+    second: ResultIcons_41
+  - first:
+      213: -834126067332798267
+    second: ResultIcons_42
+  - first:
+      213: 1911499848306940151
+    second: ResultIcons_43
+  - first:
+      213: -4624365495424576329
+    second: ResultIcons_44
+  - first:
+      213: -8754375925553672297
+    second: ResultIcons_45
+  - first:
+      213: 572407439293843448
+    second: ResultIcons_46
+  - first:
+      213: 6234033082375096520
+    second: ResultIcons_47
+  - first:
+      213: -158595537136014839
+    second: ResultIcons_48
+  - first:
+      213: 4078979753114199489
+    second: ResultIcons_49
+  - first:
+      213: 9013417978947349828
+    second: ResultIcons_50
+  - first:
+      213: -8103467443392923664
+    second: ResultIcons_51
+  - first:
+      213: 8328979833501088171
+    second: ResultIcons_52
+  - first:
+      213: -4711741858557140007
+    second: ResultIcons_53
+  - first:
+      213: 7466832646394359891
+    second: ResultIcons_54
+  - first:
+      213: -2380819056401760715
+    second: ResultIcons_55
+  - first:
+      213: 7825384921680801867
+    second: ResultIcons_56
+  - first:
+      213: 3435460896839271778
+    second: ResultIcons_57
+  - first:
+      213: 4428512865864708210
+    second: ResultIcons_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VictoryIcon
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 997
+        height: 789
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7a15d1e48b6e848a51df71ca0bd518
+      internalID: 5487133812919187402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatIcon
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 0
+        width: 997
+        height: 789
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be4623c14d398fc48901885aafb72c60
+      internalID: -1022493631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7772ba7333fa3624aabac23d24628ba2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":1.0},"gridSpriteSize":{"x":997.0,"y":789.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      DefeatIcon: 4593281711744710490
+      VictoryIcon: 5487133812919187402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
